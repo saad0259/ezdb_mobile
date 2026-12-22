@@ -46,3 +46,10 @@ app.*.map.json
 
 # FVM Version Cache
 .fvm/
+
+# Local environment files and signing material
+.env
+.env.*
+**/key.properties
+*.jks
+*.keystore

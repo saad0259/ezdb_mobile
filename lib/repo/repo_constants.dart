@@ -1,5 +1,4 @@
-import 'package:flutter/foundation.dart';
-
-const String baseUrl = kDebugMode && false
-    ? 'https://10.0.2.2:5501/api/v1'
-    : 'https://5.9.88.108:5501/api/v1';
+const String baseUrl = String.fromEnvironment(
+  'EZDB_API_BASE_URL',
+  defaultValue: 'https://5.9.88.108:5501/api/v1',
+);

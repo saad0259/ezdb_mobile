@@ -9,11 +9,6 @@ import 'package:shimmer/shimmer.dart';
 // import 'package:image_picker/image_picker.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-String get placesApiKey => 'REDACTED_UNUSED_PLACES_KEY';
-
-String get placesProxyUrl =>
-    "https://google-places-web-proxy.herokuapp.com/https://maps.googleapis.com/maps/api";
-
 String? Function(String?) get mandatoryValidator =>
     (String? val) => val?.isEmpty ?? true ? "This field is mandatory" : null;
 
